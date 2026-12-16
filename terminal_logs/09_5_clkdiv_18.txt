@@ -1,0 +1,5 @@
+5
+[5] Enter new CLK_DIV in hex (0x06 - 0x18): 0x18
+    Write OK. SPI_CLK_DIV_REG = 0x18 (24) -> SCLK = 1.000 MHz
+
+Enter command (h for help): 

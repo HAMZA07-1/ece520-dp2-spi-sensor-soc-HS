@@ -1,0 +1,13 @@
+# compile vhdl design source files
+vhdl xil_defaultlib  \
+"../../../../../spi_controller_1_0/hdl/spi_clk_div.vhd" \
+"../../../../../spi_controller_1_0/hdl/spi_shift_reg.vhd" \
+"../../../../../spi_controller_1_0/hdl/spi_cs_ctrl.vhd" \
+"../../../../../spi_controller_1_0/hdl/spi_fsm.vhd" \
+"../../../../../spi_controller_1_0/hdl/spi_master.vhd" \
+"../../../../../spi_controller_1_0/hdl/spi_controller_v1_0_S00_AXI.vhd" \
+"../../../../../spi_controller_1_0/hdl/spi_controller_v1_0.vhd" \
+"../../../../../spi_controller_1_0/tb/tb_spi_controller_v1_0.vhd" \
+
+# Do not sort compile order
+nosort

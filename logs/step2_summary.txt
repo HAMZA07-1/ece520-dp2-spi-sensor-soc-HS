@@ -1,0 +1,3 @@
+impl_1: write_bitstream Complete!
+WNS (ns): 12.494
+XSA: C:/ECE520_DP2_HS/design_1_wrapper.xsa

@@ -1,0 +1,5 @@
+1
+[1] Single SPI read...
+    RX_DATA = 0x1FE0  ->  light level = 255 (0xFF) / 255
+
+Enter command (h for help): 

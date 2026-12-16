@@ -1,0 +1,4 @@
+r
+[r] Software reset issued. STATUS = 0x00000000, RX = 0x00000000, CTRL = 0x00000000, CLK_DIV = 0x00000018
+
+Enter command (h for help): 

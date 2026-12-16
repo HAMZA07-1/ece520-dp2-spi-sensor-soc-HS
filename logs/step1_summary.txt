@@ -1,0 +1,3 @@
+Simulation RESULT: 25 passed, 0 failed
+IP VLNV: user.org:user:spi_controller:1.0
+AXI interface: s00_axi

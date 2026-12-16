@@ -1,0 +1,5 @@
+5
+[5] Enter new CLK_DIV in hex (0x06 - 0x18): 0x30
+    Rejected 0x30: must be 0x06 - 0x18 (1 - 4 MHz SCLK for ADC081S021).
+
+Enter command (h for help): 

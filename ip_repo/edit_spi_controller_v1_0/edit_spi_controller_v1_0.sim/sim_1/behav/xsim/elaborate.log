@@ -1,0 +1,23 @@
+Vivado Simulator v2023.1
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2023 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: C:/Xilinx/Vivado/2023.1/bin/unwrapped/win64.o/xelab.exe --incr --debug typical --relax --mt 2 -L xil_defaultlib -L secureip --snapshot tb_spi_controller_v1_0_behav xil_defaultlib.tb_spi_controller_v1_0 -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling package std.standard
+Compiling package std.textio
+Compiling package ieee.std_logic_1164
+Compiling package ieee.numeric_std
+Compiling architecture rtl of entity xil_defaultlib.spi_clk_div [spi_clk_div_default]
+Compiling architecture rtl of entity xil_defaultlib.spi_shift_reg [spi_shift_reg_default]
+Compiling architecture rtl of entity xil_defaultlib.spi_cs_ctrl [spi_cs_ctrl_default]
+Compiling architecture rtl of entity xil_defaultlib.spi_fsm [spi_fsm_default]
+Compiling architecture structural of entity xil_defaultlib.spi_master [spi_master_default]
+Compiling architecture rtl of entity xil_defaultlib.spi_controller_v1_0_S00_AXI [spi_controller_v1_0_s00_axi_defa...]
+Compiling architecture arch_imp of entity xil_defaultlib.spi_controller_v1_0 [spi_controller_v1_0_default]
+Compiling architecture sim of entity xil_defaultlib.tb_spi_controller_v1_0
+Built simulation snapshot tb_spi_controller_v1_0_behav

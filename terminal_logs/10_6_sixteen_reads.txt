@@ -1,0 +1,21 @@
+6
+[6] Capturing 16 samples, ~100 ms apart...
+    Sample  1: RX = 0x0160  light =  11
+    Sample  2: RX = 0x01A0  light =  13
+    Sample  3: RX = 0x01A0  light =  13
+    Sample  4: RX = 0x01A0  light =  13
+    Sample  5: RX = 0x01A0  light =  13
+    Sample  6: RX = 0x01A0  light =  13
+    Sample  7: RX = 0x01A0  light =  13
+    Sample  8: RX = 0x0180  light =  12
+    Sample  9: RX = 0x0180  light =  12
+    Sample 10: RX = 0x0180  light =  12
+    Sample 11: RX = 0x0180  light =  12
+    Sample 12: RX = 0x0180  light =  12
+    Sample 13: RX = 0x0180  light =  12
+    Sample 14: RX = 0x0160  light =  11
+    Sample 15: RX = 0x0160  light =  11
+    Sample 16: RX = 0x0160  light =  11
+    MIN = 11   AVG = 12.12   MAX = 13
+
+Enter command (h for help): 

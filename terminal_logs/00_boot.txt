@@ -1,0 +1,22 @@
+
+
+Booting SPI Sensor SoC...
+FPGA_REV_REG = 0x5200AAAA  (AXI bus OK)
+CLK_DIV initialised to 0x18 -> SCLK = 1.000 MHz
+
+==========================================================
+ ECE 520/L Design Project Part 2 - SPI Sensor SoC
+ Student: Hamza (HS)
+ PMOD ALS (ADC081S021) on PMOD JA | IP base 0x43C00000
+==========================================================
+  1 : Single SPI read (keeps current SPI_EN)
+  2 : Enable SPI controller  (SPI_EN = 1)
+  3 : Disable SPI controller (SPI_EN = 0)
+  4 : Print all registers and current light level
+  5 : Set CLK_DIV (hex, 0x06 - 0x18)
+  6 : 16 reads, ~100 ms apart -> min / avg / max
+  h : Show this menu
+  r : Software reset (SW_RST)
+----------------------------------------------------------
+
+Enter command (h for help): 

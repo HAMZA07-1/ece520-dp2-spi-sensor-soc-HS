@@ -1,0 +1,12 @@
+4
+[4] Register dump
+    0x00 FPGA_REV_REG    = 0x5200AAAA
+    0x04 SW_RST_REG      = 0x00000000
+    0x08 SPI_CTRL_REG    = 0x00000000  (SPI_EN=0)
+    0x0C SPI_STATUS_REG  = 0x00000000  (DONE=0, BUSY=0)
+    0x10 SPI_TX_REG      = 0x00000000
+    0x14 SPI_RX_REG      = 0x00000000
+    0x18 SPI_CLK_DIV_REG = 0x00000018  (SCLK = 1.000 MHz)
+    Current light level (from SPI_RX_REG) = 0 (0x00) / 255
+
+Enter command (h for help): 

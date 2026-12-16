@@ -1,0 +1,4 @@
+3
+[3] SPI controller DISABLED. SPI_CTRL_REG = 0x00000000
+
+Enter command (h for help): 

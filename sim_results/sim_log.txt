@@ -1,0 +1,41 @@
+Time resolution is 1 ps
+Note: ==============================================
+Time: 0 ps  Iteration: 0  Process: /tb_spi_controller_v1_0/stim  File: C:/ECE520_DP2_HS/ip_repo/spi_controller_1_0/tb/tb_spi_controller_v1_0.vhd
+Note:  tb_spi_controller_v1_0 : AXI-Lite SPI test
+Time: 0 ps  Iteration: 0  Process: /tb_spi_controller_v1_0/stim  File: C:/ECE520_DP2_HS/ip_repo/spi_controller_1_0/tb/tb_spi_controller_v1_0.vhd
+Note: ==============================================
+Time: 0 ps  Iteration: 0  Process: /tb_spi_controller_v1_0/stim  File: C:/ECE520_DP2_HS/ip_repo/spi_controller_1_0/tb/tb_spi_controller_v1_0.vhd
+Note: [PASS] T1  FPGA_REV_REG : got 0x5200AAAA
+Time: 360 ns  Iteration: 0  Process: /tb_spi_controller_v1_0/stim  File: C:/ECE520_DP2_HS/ip_repo/spi_controller_1_0/tb/tb_spi_controller_v1_0.vhd
+Note: [PASS] T2  SPI_CLK_DIV_REG = 0x06 : got 0x00000006
+Time: 520 ns  Iteration: 0  Process: /tb_spi_controller_v1_0/stim  File: C:/ECE520_DP2_HS/ip_repo/spi_controller_1_0/tb/tb_spi_controller_v1_0.vhd
+Note: [PASS] T3  STATUS.BUSY = 1 during transfer : got '1'
+Time: 760 ns  Iteration: 0  Process: /tb_spi_controller_v1_0/stim  File: C:/ECE520_DP2_HS/ip_repo/spi_controller_1_0/tb/tb_spi_controller_v1_0.vhd
+Note: [PASS] T6  SPI_CTRL_REG (START reads 0, SPI_EN = 1) : got 0x00000002
+Time: 840 ns  Iteration: 0  Process: /tb_spi_controller_v1_0/stim  File: C:/ECE520_DP2_HS/ip_repo/spi_controller_1_0/tb/tb_spi_controller_v1_0.vhd
+Note: [PASS] T10 SCLK period in ns for CLK_DIV = 6 : got 280
+Time: 1250 ns  Iteration: 2  Process: /tb_spi_controller_v1_0/stim  File: C:/ECE520_DP2_HS/ip_repo/spi_controller_1_0/tb/tb_spi_controller_v1_0.vhd
+Note: [PASS] T5a STATUS after transfer (DONE=1, BUSY=0) : got 0x00000002
+Time: 5360 ns  Iteration: 0  Process: /tb_spi_controller_v1_0/stim  File: C:/ECE520_DP2_HS/ip_repo/spi_controller_1_0/tb/tb_spi_controller_v1_0.vhd
+Note: [PASS] T5b STATUS second read (DONE cleared) : got 0x00000000
+Time: 5440 ns  Iteration: 0  Process: /tb_spi_controller_v1_0/stim  File: C:/ECE520_DP2_HS/ip_repo/spi_controller_1_0/tb/tb_spi_controller_v1_0.vhd
+Note: [PASS] T4  SPI_RX_REG = known MISO frame : got 0x000014A0
+Time: 5520 ns  Iteration: 0  Process: /tb_spi_controller_v1_0/stim  File: C:/ECE520_DP2_HS/ip_repo/spi_controller_1_0/tb/tb_spi_controller_v1_0.vhd
+Note: [PASS] T4  extracted light value (RX>>5)&0xFF : got 0xA5
+Time: 5520 ns  Iteration: 0  Process: /tb_spi_controller_v1_0/stim  File: C:/ECE520_DP2_HS/ip_repo/spi_controller_1_0/tb/tb_spi_controller_v1_0.vhd
+Note: [PASS] T7  STATUS.BUSY = 0 with SPI_EN = 0 : got '0'
+Time: 15740 ns  Iteration: 0  Process: /tb_spi_controller_v1_0/stim  File: C:/ECE520_DP2_HS/ip_repo/spi_controller_1_0/tb/tb_spi_controller_v1_0.vhd
+Note: [PASS] T7  no cs_n falling edge : got 0
+Time: 15740 ns  Iteration: 0  Process: /tb_spi_controller_v1_0/stim  File: C:/ECE520_DP2_HS/ip_repo/spi_controller_1_0/tb/tb_spi_controller_v1_0.vhd
+Note: [PASS] T7  cs_n level : got '1'
+Time: 15740 ns  Iteration: 0  Process: /tb_spi_controller_v1_0/stim  File: C:/ECE520_DP2_HS/ip_repo/spi_controller_1_0/tb/tb_spi_controller_v1_0.vhd
+Note: [PASS] T8  RX before SW_RST (0x1FE0) : got 0x00001FE0
+Time: 20500 ns  Iteration: 0  Process: /tb_spi_controller_v1_0/stim  File: C:/ECE520_DP2_HS/ip_repo/spi_controller_1_0/tb/tb_spi_controller_v1_0.vhd
+Note: [PASS] T8  DONE cleared by SW_RST : got 0x00000000
+Time: 20740 ns  Iteration: 0  Process: /tb_spi_controller_v1_0/stim  File: C:/ECE520_DP2_HS/ip_repo/spi_controller_1_0/tb/tb_spi_controller_v1_0.vhd
+Note: [PASS] T8  RX_DATA cleared by SW_RST : got 0x00000000
+Time: 20820 ns  Iteration: 0  Process: /tb_spi_controller_v1_0/stim  File: C:/ECE520_DP2_HS/ip_repo/spi_controller_1_0/tb/tb_spi_controller_v1_0.vhd
+Note: [PASS] T8  CLK_DIV kept after SW_RST : got 0x00000006
+Time: 20900 ns  Iteration: 0  Process: /tb_spi_controller_v1_0/stim  File: C:/ECE520_DP2_HS/ip_repo/spi_controller_1_0/tb/tb_spi_controller_v1_0.vhd
+Note: [PASS] T8  SPI_EN kept after SW_RST : got 0x00000002
+Time: 20980 ns  Iteration: 0  Process: /tb_spi_controller_v1_0/stim  File: C:/ECE520_DP2_HS/ip_repo/spi_

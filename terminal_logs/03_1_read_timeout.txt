@@ -1,0 +1,5 @@
+1
+[1] Single SPI read...
+    ERROR: timeout waiting for transfer (is SPI_EN = 0? press '2')
+
+Enter command (h for help): 

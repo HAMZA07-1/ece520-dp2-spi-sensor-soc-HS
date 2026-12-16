@@ -1,0 +1,10 @@
+# Vivado / Vitis scratch
+.Xil/
+*.jou
+*.str
+*.backup.*
+*.cache/
+**/xsim.dir/
+**/.Xil/
+spi_ctrl_soc_HS_vitis/.metadata/
+spi_ctrl_soc_HS_vitis/**/.analytics
